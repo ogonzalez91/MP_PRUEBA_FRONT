@@ -1,0 +1,117 @@
+/* ===============================
+   CONTENEDOR GENERAL
+================================ */
+.expediente-container {
+  max-width: 720px;
+  background-color: #ffffff;
+  padding: 24px 28px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* ===============================
+   TÍTULO
+================================ */
+.expediente-title {
+  margin-bottom: 20px;
+  font-size: 22px;
+  font-weight: 600;
+  color: #1e3c72;
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 10px;
+}
+
+/* ===============================
+   FORMULARIO
+================================ */
+.expediente-form {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+/* ===============================
+   LABEL
+================================ */
+.expediente-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #444;
+}
+
+/* ===============================
+   INPUT / TEXTAREA
+================================ */
+.expediente-input,
+.expediente-textarea {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 14px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.expediente-input:focus,
+.expediente-textarea:focus {
+  outline: none;
+  border-color: #1e3c72;
+  box-shadow: 0 0 0 2px rgba(30, 60, 114, 0.2);
+}
+
+.expediente-textarea {
+  resize: vertical;
+}
+
+/* ===============================
+   MENSAJES
+================================ */
+.expediente-success {
+  background-color: #e6f7ec;
+  color: #1e7e34;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 13px;
+}
+
+.expediente-error {
+  background-color: #fdecea;
+  color: #a71d2a;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 13px;
+}
+
+/* ===============================
+   BOTONES
+================================ */
+.expediente-actions {
+  margin-top: 10px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.expediente-button {
+  background-color: #1e3c72;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.expediente-button:hover {
+  background-color: #163061;
+}
+
+.expediente-button:active {
+  transform: scale(0.97);
+}
+
+.expediente-button:disabled {
+  background-color: #9bb0d3;
+  cursor: not-allowed;
+}

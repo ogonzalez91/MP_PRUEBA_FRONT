@@ -1,0 +1,44 @@
+/* Layout general */
+.layout {
+  display: flex;
+  height: 100vh;
+}
+
+/* Área principal */
+.content {
+  flex: 1;
+  background-color: #f4f6f9;
+  padding: 20px;
+}
+
+/* Header superior */
+.content-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+/* Botón cerrar sesión */
+.logout-button {
+  background-color: #c0392b;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.logout-button:hover {
+  background-color: #a93226;
+}
+
+/* Cuerpo */
+.content-body {
+  background: white;
+  padding: 20px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}

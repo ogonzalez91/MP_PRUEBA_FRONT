@@ -1,0 +1,126 @@
+/* ===============================
+   CONTENEDOR GENERAL
+================================ */
+.cambiar-estado-container {
+  padding: 20px;
+}
+
+/* ===============================
+   TÍTULO
+================================ */
+.cambiar-estado-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1e3c72;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #e0e6f0;
+  padding-bottom: 8px;
+}
+
+/* ===============================
+   FORMULARIO
+================================ */
+.cambiar-estado-form {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  max-width: 420px;
+}
+
+/* ===============================
+   GRUPO DE CAMPO
+================================ */
+.cambiar-estado-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* ===============================
+   LABEL
+================================ */
+.cambiar-estado-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #333;
+}
+
+/* ===============================
+   SELECT / TEXTAREA
+================================ */
+.cambiar-estado-select,
+.cambiar-estado-textarea {
+  padding: 9px 10px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #cfd6e4;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.cambiar-estado-select:focus,
+.cambiar-estado-textarea:focus {
+  outline: none;
+  border-color: #1e3c72;
+  box-shadow: 0 0 0 2px rgba(30, 60, 114, 0.2);
+}
+
+.cambiar-estado-textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+/* ===============================
+   MENSAJES
+================================ */
+.cambiar-estado-success {
+  background-color: #e8f6ee;
+  color: #1e7e34;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.cambiar-estado-error {
+  background-color: #fdecea;
+  color: #a71d2a;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+/* ===============================
+   ACCIONES
+================================ */
+.cambiar-estado-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 10px;
+}
+
+/* ===============================
+   BOTÓN
+================================ */
+.cambiar-estado-button {
+  background-color: #f39c12;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.cambiar-estado-button:hover {
+  background-color: #d68910;
+}
+
+.cambiar-estado-button:active {
+  transform: scale(0.97);
+}
+
+.cambiar-estado-button:disabled {
+  background-color: #f7c97c;
+  cursor: not-allowed;
+}

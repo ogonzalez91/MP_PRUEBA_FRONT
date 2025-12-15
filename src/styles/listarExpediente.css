@@ -1,0 +1,184 @@
+.listar-container {
+  background: #fff;
+  padding: 22px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.listar-title {
+  font-size: 22px;
+  color: #1e3c72;
+  margin-bottom: 20px;
+}
+
+.listar-filtros {
+  margin-bottom: 16px;
+}
+
+.listar-filtros label {
+  font-size: 13px;
+  font-weight: 500;
+  margin-right: 10px;
+}
+
+.listar-filtros select {
+  padding: 6px 10px;
+  font-size: 14px;
+}
+
+.listar-tabla-container {
+  overflow-x: auto;
+}
+
+.listar-tabla {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.listar-tabla th {
+  background-color: #1e3c72;
+  color: white;
+  padding: 10px;
+  text-align: left;
+}
+
+.listar-tabla td {
+  padding: 8px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.listar-tabla tr:hover {
+  background-color: #f2f6ff;
+}
+
+.sin-datos {
+  text-align: center;
+  padding: 14px;
+}
+
+.estado-badge {
+  background-color: #e3f2fd;
+  color: #0d47a1;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* ===============================
+   SELECT ESTADO EXPEDIENTE
+================================ */
+.listar-filtros {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.listar-filtros select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+
+  background-color: #ffffff;
+  border: 1px solid #1e3c72;
+  border-radius: 6px;
+  padding: 8px 36px 8px 12px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #1e3c72;
+  cursor: pointer;
+  min-width: 220px;
+
+  /* Flecha personalizada */
+  background-image:
+    linear-gradient(45deg, transparent 50%, #1e3c72 50%),
+    linear-gradient(135deg, #1e3c72 50%, transparent 50%);
+  background-position:
+    calc(100% - 18px) calc(50% - 3px),
+    calc(100% - 12px) calc(50% - 3px);
+  background-size:
+    6px 6px,
+    6px 6px;
+  background-repeat: no-repeat;
+
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.listar-filtros select:hover {
+  border-color: #163061;
+}
+
+.listar-filtros select:focus {
+  outline: none;
+  border-color: #163061;
+  box-shadow: 0 0 0 2px rgba(30, 60, 114, 0.25);
+}
+
+
+
+/* ===============================
+   BOTONES DE ACCIÓN
+================================ */
+.accion-btn {
+  background-color: #1e3c72;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  cursor: pointer;
+  margin-right: 6px;
+  transition: background-color 0.2s;
+}
+
+.accion-btn:hover {
+  background-color: #163061;
+}
+
+.accion-btn.secondary {
+  background-color: #2c7be5;
+}
+
+.accion-btn.secondary:hover {
+  background-color: #1a68d1;
+}
+
+/* ===============================
+   TABLA INDICIOS
+================================ */
+.indicio-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.indicio-table th {
+  background-color: #2c7be5;
+  color: white;
+  padding: 8px;
+  text-align: left;
+}
+
+.indicio-table td {
+  padding: 8px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.indicio-table tr:hover {
+  background-color: #f2f6ff;
+}
+
+.sin-indicios {
+  text-align: center;
+  padding: 14px;
+}
+
+.accion-btn.warning {
+  background-color: #f39c12;
+}
+
+.accion-btn.warning:hover {
+  background-color: #d68910;
+}
